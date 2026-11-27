@@ -1269,7 +1269,7 @@ pre {
   display: block;
   height: 100%;
   width: var(--w, 0%);
-  background: linear-gradient(90deg, #14b8a6, #2dd4bf);
+  background: linear-gradient(90deg, var(--color-accent), #2dd4bf);
   border-radius: 999px;
   animation: growBar 1s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
