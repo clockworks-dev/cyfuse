@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cybersecurity — Secondary School Curriculum</title>
+  <meta name="description"
+    content="Cybersecurity curriculum for secondary school: 9 modules, 35 hours, 18 practical tasks, CTF competitions and a code of ethics." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://api.fontshare.com/v2/css?f[]=clash-display@400,500,600,700&f[]=satoshi@400,500,700&display=swap"
+    rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="../styles.css" />
+  <link rel="icon" href="../media/CyFuse-LOGO.svg" type="image/svg+xml">
+</head>
+
+<body>
+
+  <!-- ===================== HEADER ===================== -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#vrh" class="brand" aria-label="Cybersecurity — home">
+        <img style="height: 4.5rem;" src="../media/CyFuse-LOGO-horizontal-white.svg" alt="CyFuse project logo">
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#program">Program</a>
+        <a href="#moduli">Modules</a>
+        <a href="#raspored">Schedule</a>
+        <a href="#vrednovanje">Assessment</a>
+        <a href="#etika">Ethics</a>
+        <a href="#oprema">Equipment</a>
+        <a href="#izvori">Sources</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="vrh">
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+      <div class="hero__grid-bg" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__copy reveal">
+          <p class="eyebrow">// CURRICULUM · SECONDARY SCHOOL · GRADE 3</p>
+          <h1 class="hero__title">Cyber<br /><span class="hero__accent">security</span></h1>
+          <p class="hero__lead">
+            Learn how attackers think and how systems are defended — from phishing and
+            cryptography to web vulnerabilities, the cloud and IoT devices. All in an isolated
+            lab environment.
+          </p>
+          <ul class="hero__meta" role="list">
+            <li><strong>9</strong> modules</li>
+            <li><strong>35</strong> teaching hours</li>
+            <li><strong>18</strong> practical tasks</li>
+            <li><strong>70&nbsp;%</strong> hands-on work</li>
+          </ul>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#moduli">Explore the modules
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+            <a class="btn btn--ghost" href="#raspored">Delivery schedule</a>
+          </div>
+        </div>
+        <div class="hero__terminal reveal" aria-hidden="true">
+          <div class="terminal">
+            <div class="terminal__bar">
+              <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+              <span class="terminal__title">lab@school:~</span>
+            </div>
+            <div class="terminal__body">
+              <p><span class="t-prompt">$</span> <span class="t-cmd" id="type-cmd"></span><span
+                  class="t-cursor">▌</span></p>
+              <div id="type-out" class="t-out"></div>
+            </div>
+          </div>
+          <div class="hero__badge">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <path d="M12 3l9 4v5c0 5.5-4 9.4-9 11-5-1.6-9-5.5-9-11V7l9-4z" />
+            </svg>
+            All tasks are carried out only in an isolated lab
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== PROGRAM ===================== -->
+    <section class="section" id="program">
+      <div class="container">
+        <p class="eyebrow reveal">[ 01 ] — GENERAL INFORMATION</p>
+        <h2 class="section__title reveal">About the program</h2>
+        <p class="section__lead reveal">
+          The program gives students a fundamental understanding of cybersecurity and a
+          responsible, ethical attitude toward the digital world.
+        </p>
+        <div class="grid grid--4">
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="9" />
+                <circle cx="12" cy="12" r="4" />
+                <circle cx="12" cy="12" r="1" fill="currentColor" />
+              </svg>
+            </div>
+            <h3>Program goal</h3>
+            <p>Students gain a fundamental understanding of cybersecurity, learn how attackers think and how
+              systems are defended, and develop a responsible, ethical attitude toward the digital world.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" />
+              </svg>
+            </div>
+            <h3>Target group</h3>
+            <p>Secondary school students — Grade 3, IT and STEM tracks. Adaptable to other tracks with a
+              gentler pace of delivery.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M9 11l3 3L22 4" />
+                <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11" />
+              </svg>
+            </div>
+            <h3>Prerequisites</h3>
+            <p>Basic computer skills, a basic understanding of networks (IP address, browser, server) and the
+              basics of programming — Python preferred. No deeper prior knowledge is required.</p>
+          </article>
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 20v-6M10 20V8M16 20v-9M22 20V4" />
+                <path d="M2 20h20" />
+              </svg>
+            </div>
+            <h3>Course structure</h3>
+            <p>Nine thematic modules over 35 hours. About 30&nbsp;% theory and 70&nbsp;% hands-on work: lab
+              exercises, CTF tasks and mini-projects — exclusively in an isolated environment.</p>
+          </article>
+        </div>
+
+        <!-- Satnica -->
+        <div class="hours reveal">
+          <div class="hours__head">
+            <h3>Hours overview — 9 modules, 35 hours in total</h3>
+            <span class="hours__note">1 hour = 45 minutes (school period)</span>
+          </div>
+          <div class="hours__rows" id="hours-rows"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== MODULI ===================== -->
+    <section class="section section--offset" id="moduli">
+      <div class="container">
+        <p class="eyebrow reveal">[ 02 ] — MODULES</p>
+        <h2 class="section__title reveal">Nine &nbsp;modules</h2>
+        <p class="section__lead reveal">
+          Each module includes learning outcomes, content, practical tasks and verified
+          sources. Select a module for details.
+        </p>
+
+        <div class="mod-tabs reveal" id="mod-tabs" role="tablist" aria-label="Module selection"></div>
+
+        <div class="mod-detail" id="mod-detail"></div>
+
+        <div class="mod-nav">
+          <button class="btn btn--ghost" id="mod-prev">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              aria-hidden="true">
+              <path d="M19 12H5M11 6l-6 6 6 6" />
+            </svg>
+            Previous module
+          </button>
+          <button class="btn btn--ghost" id="mod-next">
+            Next module
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== RASPORED ===================== -->
+    <section class="section" id="raspored">
+      <div class="container">
+        <p class="eyebrow reveal">[ 03 ] — DELIVERY SCHEDULE</p>
+        <h2 class="section__title reveal">Two delivery options</h2>
+        <p class="section__lead reveal">
+          The curriculum can be delivered as an intensive block program or spread
+          across the school year.
+        </p>
+
+        <div class="sched-tabs reveal" role="tablist" aria-label="Schedule option">
+          <button class="sched-tab is-active" id="tab-a" role="tab" aria-selected="true"
+            aria-controls="sched-a">Option A — block program</button>
+          <button class="sched-tab" id="tab-b" role="tab" aria-selected="false" aria-controls="sched-b">Option B —
+            across the school year</button>
+        </div>
+
+        <div class="sched-panel reveal" id="sched-a" role="tabpanel">
+          <h3 class="sched-panel__title">Block program: 5 days × 7 hours</h3>
+          <div class="sched-table sched-table--days">
+            <div class="sched-row sched-row--head">
+              <span>Day</span><span>Content (module and hours)</span>
+            </div>
+            <div class="sched-row"><span class="sched-day">Day 1</span><span>Module 1: Cyber Security Awareness (3) +
+                Module 2: Ethical Hacking (4)</span></div>
+            <div class="sched-row"><span class="sched-day">Day 2</span><span>Module 3: Network Security (5) + Module 4:
+                OSINT (2)</span></div>
+            <div class="sched-row"><span class="sched-day">Day 3</span><span>Module 4: OSINT (1) + Module 5:
+                Cryptography (4) + Module 6: OWASP (2)</span></div>
+            <div class="sched-row"><span class="sched-day">Day 4</span><span>Module 6: OWASP (3) + Module 7: Cloud
+                security (3) + Module 8: Reverse Engineering (1)</span></div>
+            <div class="sched-row"><span class="sched-day">Day 5</span><span>Module 8: Reverse Engineering (3) + Module
+                9: IoT security (4)</span></div>
+          </div>
+        </div>
+
+        <div class="sched-panel is-hidden" id="sched-b" role="tabpanel">
+          <h3 class="sched-panel__title">Across the school year: 18 weeks</h3>
+          <div class="sched-table sched-table--weeks">
+            <div class="sched-row sched-row--head">
+              <span>Wk.</span><span>Content</span><span>Wk.</span><span>Content</span>
+            </div>
+            <div class="sched-row"><span class="sched-day">1</span><span>Module 1 (2)</span><span
+                class="sched-day">10</span><span>Module 5 (1) + Module 6 (1)</span></div>
+            <div class="sched-row"><span class="sched-day">2</span><span>Module 1 (1) + Module 2 (1)</span><span
+                class="sched-day">11</span><span>Module 6 (2)</span></div>
+            <div class="sched-row"><span class="sched-day">3</span><span>Module 2 (2)</span><span
+                class="sched-day">12</span><span>Module 6 (2)</span></div>
+            <div class="sched-row"><span class="sched-day">4</span><span>Module 2 (1) + Module 3 (1)</span><span
+                class="sched-day">13</span><span>Module 7 (2)</span></div>
+            <div class="sched-row"><span class="sched-day">5</span><span>Module 3 (2)</span><span
+                class="sched-day">14</span><span>Module 7 (1) + Module 8 (1)</span></div>
+            <div class="sched-row"><span class="sched-day">6</span><span>Module 3 (2)</span><span
+                class="sched-day">15</span><span>Module 8 (2)</span></div>
+            <div class="sched-row"><span class="sched-day">7</span><span>Module 4 (2)</span><span
+                class="sched-day">16</span><span>Module 8 (1) + Module 9 (1)</span></div>
+            <div class="sched-row"><span class="sched-day">8</span><span>Module 4 (1) + Module 5 (1)</span><span
+                class="sched-day">17</span><span>Module 9 (2)</span></div>
+            <div class="sched-row"><span class="sched-day">9</span><span>Module 5 (2)</span><span
+                class="sched-day">18</span><span>Module 9 (1)</span></div>
+          </div>
+        </div>
+
+        <aside class="callout callout--info reveal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path d="M13 2L3 14h7l-1 8 10-12h-7l1-8z" />
+          </svg>
+          <p><strong>An excellent motivator and final check</strong> is taking part in the <a
+              href="https://www.cert.hr/hacknite" target="_blank" rel="noopener">Hacknite CTF competition of the National
+              CERT</a>, designed specifically for secondary school teams.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== VREDNOVANJE ===================== -->
+    <section class="section section--offset" id="vrednovanje">
+      <div class="container container--narrow">
+        <p class="eyebrow reveal">[ 04 ] — ASSESSMENT</p>
+        <h2 class="section__title reveal">How achievement is assessed</h2>
+        <div class="grade-list">
+          <div class="grade reveal">
+            <div class="grade__head">
+              <h3>Practical exercises and lab work</h3><span class="grade__pct">40&nbsp;%</span>
+            </div>
+            <div class="grade__bar"><span style="--w:40%"></span></div>
+            <p>Completed tasks, notes and documentation.</p>
+          </div>
+          <div class="grade reveal">
+            <div class="grade__head">
+              <h3>Mini-quizzes per module</h3><span class="grade__pct">20&nbsp;%</span>
+            </div>
+            <div class="grade__bar"><span style="--w:20%"></span></div>
+            <p>Short knowledge checks after each module.</p>
+          </div>
+          <div class="grade reveal">
+            <div class="grade__head">
+              <h3>Final project / team CTF</h3><span class="grade__pct">30&nbsp;%</span>
+            </div>
+            <div class="grade__bar"><span style="--w:30%"></span></div>
+            <p>Report, presentation and teamwork.</p>
+          </div>
+          <div class="grade reveal">
+            <div class="grade__head">
+              <h3>Participation and code of ethics</h3><span class="grade__pct">10&nbsp;%</span>
+            </div>
+            <div class="grade__bar"><span style="--w:10%"></span></div>
+            <p>Taking part in discussions and following the rules.</p>
+          </div>
+        </div>
+        <p class="section__lead reveal">
+          In addition to grades, students receive descriptive progress feedback, self-assessment and
+          peer assessment at the final presentation. Students are encouraged to take part in the
+          National CERT's Hacknite CTF competition as a practical test of their knowledge.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================== CODE OF ETHICS ===================== -->
+    <section class="section" id="etika">
+      <div class="container container--narrow">
+        <p class="eyebrow reveal">[ 05 ] — PROGRAM CODE OF ETHICS</p>
+        <h2 class="section__title reveal">A code signed by all students</h2>
+        <ol class="ethics reveal" role="list">
+          <li><span class="ethics__num">01</span>
+            <p>We use tools and techniques <strong>only in the lab</strong> or on systems for which we have explicit
+              written permission.</p>
+          </li>
+          <li><span class="ethics__num">02</span>
+            <p>We <strong>never test</strong> the school network, other people's devices, accounts or websites.</p>
+          </li>
+          <li><span class="ethics__num">03</span>
+            <p>We respect <strong>the privacy of others</strong> — we do not collect or share personal data.</p>
+          </li>
+          <li><span class="ethics__num">04</span>
+            <p>We <strong>responsibly report</strong> the vulnerabilities we find.</p>
+          </li>
+          <li><span class="ethics__num">05</span>
+            <p>We use our knowledge <strong>for defense and protection</strong>, not for harm.</p>
+          </li>
+        </ol>
+        <aside class="callout callout--warn reveal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <path d="M12 9v4M12 17h.01" />
+            <path d="M10.3 3.9L1.8 18a2 2 0 001.7 3h17a2 2 0 001.7-3L13.7 3.9a2 2 0 00-3.4 0z" />
+          </svg>
+          <p><strong>Legal note:</strong> unauthorized access to a computer system is a criminal offense under the <a
+              href="https://www.zakon.hr/z/98/kazneni-zakon" target="_blank" rel="noopener">Criminal Code of the Republic of Croatia (Art. 266
+              — Unauthorized Access)</a> — imprisonment of up to two years, or up to three years in the case of government
+            bodies' systems and similar. The framework is further defined by the <a href="https://ncsc.hr/hr/nacionalni-zakonodavni-okvir"
+              target="_blank" rel="noopener">Cybersecurity Act (OG 14/24)</a>, which transposes the NIS2 Directive.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===================== OPREMA ===================== -->
+    <section class="section section--offset" id="oprema">
+      <div class="container">
+        <p class="eyebrow reveal">[ 06 ] — EQUIPMENT AND TOOLS</p>
+        <h2 class="section__title reveal">What is needed for delivery</h2>
+        <div class="grid grid--3">
+          <article class="card card--compact reveal">
+            <h3><span class="mono-tag">hw</span> Computers</h3>
+            <p>8 GB of RAM or more for virtual machines; alternatively a cloud lab (TryHackMe, picoCTF
+              picoGym).</p>
+          </article>
+          <article class="card card--compact reveal">
+            <h3><span class="mono-tag">vm</span> Virtualization</h3>
+            <p>VirtualBox or VMware, Kali Linux, vulnerable virtual machines (Metasploitable2).</p>
+          </article>
+          <article class="card card--compact reveal">
+            <h3><span class="mono-tag">net</span> Network</h3>
+            <p>Wireshark, Nmap, Cisco Packet Tracer.</p>
+          </article>
+          <article class="card card--compact reveal">
+            <h3><span class="mono-tag">web</span> Web</h3>
+            <p>OWASP Juice Shop, DVWA, a browser with developer tools.</p>
+          </article>
+          <article class="card card--compact reveal">
+            <h3><span class="mono-tag">sec</span> Cryptography</h3>
+            <p>CyberChef, Python, GPG.</p>
+          </article>
+          <article class="card card--compact reveal">
+            <h3><span class="mono-tag">rev</span> Reverse engineering</h3>
+            <p>Ghidra, strings, GDB, two prepared crackme tasks.</p>
+          </article>
+          <article class="card card--compact reveal">
+            <h3><span class="mono-tag">iot</span> IoT</h3>
+            <p>Raspberry Pi or ESP32 (optional), MQTT broker (Mosquitto).</p>
+          </article>
+          <article class="card card--compact reveal">
+            <h3><span class="mono-tag">iso</span> Isolated network</h3>
+            <p>The lab must be separated from the school network.</p>
+          </article>
+          <article class="card card--compact card--cta reveal">
+            <h3><span class="mono-tag">tip</span> Delivery tips</h3>
+            <ul class="tips">
+              <li>Start each module with a short, motivating real-life example (a news story, an incident, a CTF
+                task).</li>
+              <li>Prioritize hands-on work; keep theory short and visual.</li>
+              <li>Mix teams by prior knowledge and further challenge advanced students with harder CTF levels.</li>
+              <li>Involve guest lecturers from industry (CARNET's National CERT, local companies) when possible.
+              </li>
+              <li>Update the content regularly — the field changes quickly (OWASP Top 10 received a new version in 2025).</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== IZVORI ===================== -->
+    <section class="section" id="izvori">
+      <div class="container">
+        <p class="eyebrow reveal">[ 07 ] — SOURCES</p>
+        <h2 class="section__title reveal">Verified external resources</h2>
+        <p class="section__lead reveal">All sources verified in November 2026.</p>
+        <div id="sources-list"></div>
+        <aside class="callout callout--info reveal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            aria-hidden="true">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 16v-4M12 8h.01" />
+          </svg>
+          <p><strong>Note on source verification:</strong> The OWASP Top 10 list was updated in 2025 (new categories
+            Software Supply Chain Failures and Mishandling of Exceptional Conditions). The TryHackMe "Pre Security" path
+            was refreshed in February 2026. CARNET's handbook "Fundamentals of Cyber Protection…" was published in May 2025
+            on Edutorij.</p>
+        </aside>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img style="width: 2.5rem;" src="../media/CyFuse-LOGO.svg"
+          alt="CyFuse project logo, a layered depiction of shields representing our digital security.">
+        <div>
+          <p class="footer__title">Cybersecurity</p>
+          <p class="footer__sub">Curriculum · 9 modules · 35 hours · secondary school</p>
+        </div>
+      </div>
+      <div class="footer__note">
+        <p>Sources verified in November 2026.</p>
+        <img src="../media/EU.png" alt="Funded by the European Union">
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
