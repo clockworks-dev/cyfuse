@@ -17,7 +17,7 @@ const MODULES = [
     ],
     content: [
       'Zašto je sigurnost važna: stvarni incidenti i posljedice (<strong>WannaCry</strong>, povrede podataka)',
-      '<strong>CIA trijada</strong>; prijetnja, ranjivost, rizik — kako napadač razmišlja',
+      '<strong>CIA trijada</strong>, prijetnja, ranjivost, rizik — kako napadač razmišlja',
       'Vrste napadača i motivacije: <strong>phishing, malware, ransomware, DDoS</strong>',
       'Socijalni inženjering i psihologija prijevare (hitnost, autoritet, strah)',
       'Lozinke i upravitelji lozinki, <strong>dvofaktorska autentifikacija</strong> (2FA/MFA)',
@@ -575,7 +575,7 @@ function renderHours() {
         <p class="hour-row__name">${m.name}</p>
         <div class="hour-row__bar"><span style="--w:${(m.hrs / max) * 100}%"></span></div>
       </div>
-      <span class="hour-row__hrs">${m.hrs} ${m.hrs === 1 ? 'sat' : 'sata'}</span>
+      <span class="hour-row__hrs">${m.hrs} ${m.hrs < 5 ? 'sata' : 'sati'}</span>
     </div>
   `).join('') + `
     <div class="hour-row hour-row--total">
@@ -631,7 +631,7 @@ function renderModule() {
       <div class="mod-block">
         <p class="mod-block__title">Ishodi učenja</p>
         <ul class="tick-list">
-          <li>Učenik će moći ${m.outcomes.map(esc).join('.</li><li>')}.</li>
+          <li>učenik će moći ${m.outcomes.map(esc).join('</li><li>')}</li>
         </ul>
       </div>
       <div class="mod-block">
